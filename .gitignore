@@ -1,0 +1,82 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Git and local metadata
+.claudecode/
+.opencode/
+SPEC.md
+openapi.json
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+backend/.env
+frontend/.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.pyo
+*.so
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+dist/
+build/
+site/
+.eggs/
+*.egg
+*.egg-info/
+.venv/
+venv/
+env/
+ENV/
+backend/venv/
+backend/.venv/
+
+# Jupyter and data science
+.ipynb_checkpoints/
+
+# Node / frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/coverage/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Test results and runtime outputs
+coverage/
+test-results/
+logs/
+*.log
+*.pid
+*.seed
+
+# Docker and local volumes
+postgres_data/
+influxdb_data/
+
+# Build and cache directories
+.cache/
+tmp/
+temp/
+assets/generated/
